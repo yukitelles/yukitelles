@@ -1,22 +1,43 @@
-
-<!-- BANNER -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:001a00,50:003b00,100:00ff41&height=180&section=header&text=YUKI%20TELLES&fontSize=42&fontColor=00ff41&fontAlignY=38&desc=CYBERSECURITY%20%7C%20BLUE%20TEAM&descSize=16&descAlignY=58&animation=fadeIn" />
-</p>
-
-<!-- ANIMAÇÃO DE TEXTO -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Estudante+de+Ciberseguran%C3%A7a;Foco+em+Blue+Team+e+SOC;Seguran%C3%A7a+de+Redes;Python+%7C+Linux+%7C+An%C3%A1lise+de+Logs" />
-</p>
-
-```bash
+<!-- TERMINAL DE APRESENTAÇÃO -->
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <samp>● <font color="#00FF41">●</font> ● &nbsp; <b>yuki@cyberlab</b>: ~</samp>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <pre>
 ┌──[yuki@cyberlab]─[~]
-└──$ whoami
+└─$ whoami
 
+Yuki Telles
 Estudante de Cibersegurança
 Técnico em Redes de Computadores
-Direcionando meus estudos para Segurança Defensiva.
-```
+
+└─$ cat focus.txt
+
+Blue Team | SOC | Segurança de Redes
+Análise de Logs | Python
+
+└─$ cat status.txt
+
+Aprendendo • Praticando • Desenvolvendo
+        </pre>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yukitellescyber/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00AA44?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/yukitelles">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-00AA44?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
