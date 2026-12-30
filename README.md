@@ -1,6 +1,6 @@
 <!-- TERMINAL PERSONALIZADO -->
 <p align="center">
-  <img src="./assets/terminal-yuki.svg" width="100%" alt="Terminal de apresentação de Yuki Telles: estudante de Cibersegurança, com foco em Blue Team, SOC e Segurança de Redes." />
+  <img src="./assets/terminal-yuki.gif" width="100%" alt="Terminal de apresentação de Yuki Telles: estudante de Cibersegurança, com foco em Blue Team, SOC e Segurança de Redes." />
 </p>
 
 <p align="center">
