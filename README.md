@@ -1,41 +1,14 @@
-<!-- TERMINAL DE APRESENTAÇÃO -->
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <samp>● <font color="#00FF41">●</font> ● &nbsp; <b>yuki@cyberlab</b>: ~</samp>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <pre>
-┌──[yuki@cyberlab]─[~]
-└─$ whoami
-
-Yuki Telles
-Estudante de Cibersegurança
-Técnico em Redes de Computadores
-
-└─$ cat focus.txt
-
-Blue Team | SOC | Segurança de Redes
-Análise de Logs | Python
-
-└─$ cat status.txt
-
-Aprendendo • Praticando • Desenvolvendo
-        </pre>
-      </td>
-    </tr>
-  </table>
-</div>
+<!-- TERMINAL PERSONALIZADO -->
+<p align="center">
+  <img src="./assets/terminal-yuki.svg" width="100%" alt="Terminal de apresentação de Yuki Telles: estudante de Cibersegurança, com foco em Blue Team, SOC e Segurança de Redes." />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yukitellescyber/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00AA44?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00AA44?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/yukitelles">
-    <img src="https://img.shields.io/badge/GITHUB-PROFILE-00AA44?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-00AA44?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
