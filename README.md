@@ -49,20 +49,20 @@ Acredito no aprendizado baseado em prática, por isso busco desenvolver projetos
 
 | Projeto | Descrição |
 |---|---|
-| [Python Log Analyzer](https://github.com/yukitelles0-blip/python-log-analyzer) | Análise de logs de autenticação e identificação de atividades suspeitas. |
-| [AI Agent Security Lab](https://github.com/yukitelles0-blip/ai-agent-security-lab) | Laboratório educacional sobre Excessive Agency e princípio do menor privilégio em agentes de IA. |
-| [Cyber Attack Lab](https://github.com/yukitelles0-blip/cyber-attack-lab) | Simulador visual para aprendizado de conceitos de segurança cibernética. |
+| [Python Log Analyzer](https://github.com/yukitelles/python-log-analyzer) | Análise de logs de autenticação e identificação de atividades suspeitas. |
+| [AI Agent Security Lab](https://github.com/yukitelles/ai-agent-security-lab) | Laboratório educacional sobre Excessive Agency e princípio do menor privilégio em agentes de IA. |
+| [Cyber Attack Lab](https://github.com/yukitelles/cyber-attack-lab) | Simulador visual para aprendizado de conceitos de segurança cibernética. |
 | [ByteAtlas](https://byteatlas.com.br/) | Portal de conhecimento e recursos voltados à tecnologia. |
 
 ## `05` // GITHUB ANALYTICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yukitelles0-blip&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yukitelles0-blip&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yukitelles&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yukitelles&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yukitelles0-blip&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yukitelles&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
 ## `06` // CONECTE-SE
@@ -71,13 +71,13 @@ Acredito no aprendizado baseado em prática, por isso busco desenvolver projetos
   <a href="https://www.linkedin.com/in/yukitellescyber/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-00AA44?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/yukitelles0-blip">
+  <a href="https://github.com/yukitelles">
     <img src="https://img.shields.io/badge/GitHub-Profile-00AA44?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yukitelles0-blip&label=PROFILE+VIEWS&color=00aa44&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=yukitelles&label=PROFILE+VIEWS&color=00aa44&style=flat" />
 </p>
 
 <p align="center">
